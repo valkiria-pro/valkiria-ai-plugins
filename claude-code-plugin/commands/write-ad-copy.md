@@ -3,7 +3,7 @@ description: "Writes ad copy for one platform within its length and policy limit
 argument-hint: "[platform] [product or URL] [language]"
 ---
 
-Use the tools of the `valkiria` MCP server. Scope from the user: $ARGUMENTS. If it names a platform (google, meta, tiktok, linkedin, microsoft, amazon), an account id or a period, keep to those and skip the steps of other platforms; otherwise use all connected platforms, the default account and the period below.
+Use the tools of the Valkiria MCP server. Apply any platform, product or landing page, and language in $ARGUMENTS. An explicit platform replaces the example platform throughout the steps, including validation. If the platform is unsupported or ambiguous, ask which supported platform to use.
 
 Write google ad copy for the product the user names (ask for it, or for its landing page URL, if missing), in the language of the landing page.
 1. If a URL is given, read it with website_audit (or ads_product_pages for a shop) for the offer, prices and proof; never invent claims, prices or discounts the page does not show.
