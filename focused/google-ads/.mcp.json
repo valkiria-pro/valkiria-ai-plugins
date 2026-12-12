@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "valkiria-google-ads": {
+      "type": "http",
+      "url": "https://valkiria.pro/mcp/google-ads"
+    }
+  }
+}

@@ -37,6 +37,29 @@ You need a Valkiria account with at least one ad account connected.
 | Manus | Connectors -> Add custom MCP -> by URL -> `https://valkiria.pro/mcp` |
 | Any other MCP client | Streamable HTTP, URL `https://valkiria.pro/mcp`, OAuth discovery at `https://valkiria.pro/.well-known/oauth-protected-resource` |
 
+## Focused plugins
+
+Besides the full server, Valkiria serves 14 smaller ones, one per ad platform or job, each with only the tools for that job. Same sign-in, same account, changes still wait for your approval. Details: https://valkiria.pro/en/ai/plugins/
+
+| Plugin | MCP URL | Claude Code | Cursor |
+| --- | --- | --- | --- |
+| Valkiria for Amazon Ads | `https://valkiria.pro/mcp/amazon-ads` | `claude plugin install valkiria-amazon-ads@valkiria` | [Add to Cursor](cursor://anysphere.cursor-deeplink/mcp/install?name=valkiria-amazon-ads&config=eyJ1cmwiOiJodHRwczovL3ZhbGtpcmlhLnByby9tY3AvYW1hem9uLWFkcyJ9) |
+| Valkiria Marketing Analytics | `https://valkiria.pro/mcp/analytics` | `claude plugin install valkiria-analytics@valkiria` | [Add to Cursor](cursor://anysphere.cursor-deeplink/mcp/install?name=valkiria-analytics&config=eyJ1cmwiOiJodHRwczovL3ZhbGtpcmlhLnByby9tY3AvYW5hbHl0aWNzIn0=) |
+| Valkiria App Growth | `https://valkiria.pro/mcp/app-growth` | `claude plugin install valkiria-app-growth@valkiria` | [Add to Cursor](cursor://anysphere.cursor-deeplink/mcp/install?name=valkiria-app-growth&config=eyJ1cmwiOiJodHRwczovL3ZhbGtpcmlhLnByby9tY3AvYXBwLWdyb3d0aCJ9) |
+| Valkiria for Google Ads | `https://valkiria.pro/mcp/google-ads` | `claude plugin install valkiria-google-ads@valkiria` | [Add to Cursor](cursor://anysphere.cursor-deeplink/mcp/install?name=valkiria-google-ads&config=eyJ1cmwiOiJodHRwczovL3ZhbGtpcmlhLnByby9tY3AvZ29vZ2xlLWFkcyJ9) |
+| Valkiria for LinkedIn Ads | `https://valkiria.pro/mcp/linkedin-ads` | `claude plugin install valkiria-linkedin-ads@valkiria` | [Add to Cursor](cursor://anysphere.cursor-deeplink/mcp/install?name=valkiria-linkedin-ads&config=eyJ1cmwiOiJodHRwczovL3ZhbGtpcmlhLnByby9tY3AvbGlua2VkaW4tYWRzIn0=) |
+| Valkiria for Meta Ads | `https://valkiria.pro/mcp/meta-ads` | `claude plugin install valkiria-meta-ads@valkiria` | [Add to Cursor](cursor://anysphere.cursor-deeplink/mcp/install?name=valkiria-meta-ads&config=eyJ1cmwiOiJodHRwczovL3ZhbGtpcmlhLnByby9tY3AvbWV0YS1hZHMifQ==) |
+| Valkiria for Microsoft Ads | `https://valkiria.pro/mcp/microsoft-ads` | `claude plugin install valkiria-microsoft-ads@valkiria` | [Add to Cursor](cursor://anysphere.cursor-deeplink/mcp/install?name=valkiria-microsoft-ads&config=eyJ1cmwiOiJodHRwczovL3ZhbGtpcmlhLnByby9tY3AvbWljcm9zb2Z0LWFkcyJ9) |
+| Valkiria for Pinterest Ads | `https://valkiria.pro/mcp/pinterest-ads` | `claude plugin install valkiria-pinterest-ads@valkiria` | [Add to Cursor](cursor://anysphere.cursor-deeplink/mcp/install?name=valkiria-pinterest-ads&config=eyJ1cmwiOiJodHRwczovL3ZhbGtpcmlhLnByby9tY3AvcGludGVyZXN0LWFkcyJ9) |
+| Valkiria for Reddit Ads | `https://valkiria.pro/mcp/reddit-ads` | `claude plugin install valkiria-reddit-ads@valkiria` | [Add to Cursor](cursor://anysphere.cursor-deeplink/mcp/install?name=valkiria-reddit-ads&config=eyJ1cmwiOiJodHRwczovL3ZhbGtpcmlhLnByby9tY3AvcmVkZGl0LWFkcyJ9) |
+| Valkiria SEO | `https://valkiria.pro/mcp/seo` | `claude plugin install valkiria-seo@valkiria` | [Add to Cursor](cursor://anysphere.cursor-deeplink/mcp/install?name=valkiria-seo&config=eyJ1cmwiOiJodHRwczovL3ZhbGtpcmlhLnByby9tY3Avc2VvIn0=) |
+| Valkiria for Snapchat Ads | `https://valkiria.pro/mcp/snapchat-ads` | `claude plugin install valkiria-snapchat-ads@valkiria` | [Add to Cursor](cursor://anysphere.cursor-deeplink/mcp/install?name=valkiria-snapchat-ads&config=eyJ1cmwiOiJodHRwczovL3ZhbGtpcmlhLnByby9tY3Avc25hcGNoYXQtYWRzIn0=) |
+| Valkiria Social Media | `https://valkiria.pro/mcp/social-media` | `claude plugin install valkiria-social-media@valkiria` | [Add to Cursor](cursor://anysphere.cursor-deeplink/mcp/install?name=valkiria-social-media&config=eyJ1cmwiOiJodHRwczovL3ZhbGtpcmlhLnByby9tY3Avc29jaWFsLW1lZGlhIn0=) |
+| Valkiria for Telegram Ads | `https://valkiria.pro/mcp/telegram-ads` | `claude plugin install valkiria-telegram-ads@valkiria` | [Add to Cursor](cursor://anysphere.cursor-deeplink/mcp/install?name=valkiria-telegram-ads&config=eyJ1cmwiOiJodHRwczovL3ZhbGtpcmlhLnByby9tY3AvdGVsZWdyYW0tYWRzIn0=) |
+| Valkiria for TikTok Ads | `https://valkiria.pro/mcp/tiktok-ads` | `claude plugin install valkiria-tiktok-ads@valkiria` | [Add to Cursor](cursor://anysphere.cursor-deeplink/mcp/install?name=valkiria-tiktok-ads&config=eyJ1cmwiOiJodHRwczovL3ZhbGtpcmlhLnByby9tY3AvdGlrdG9rLWFkcyJ9) |
+
+Any other client: add the URL as a remote Streamable HTTP server, as in the table above.
+
 ## First prompt to try
 
 > Call get_started, then audit the spend of my ad accounts for the last 30 days and show the top 3 money leaks in native currency.

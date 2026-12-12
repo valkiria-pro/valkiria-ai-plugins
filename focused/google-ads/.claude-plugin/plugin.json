@@ -1,0 +1,18 @@
+{
+  "name": "valkiria-google-ads",
+  "version": "1.0.0",
+  "description": "Google Ads: results, wasted spend, search terms, Quality Score; changes wait for owner approval.",
+  "author": {
+    "name": "Valkiria",
+    "url": "https://valkiria.pro"
+  },
+  "homepage": "https://valkiria.pro/en/ai/plugins/",
+  "privacyPolicyUrl": "https://valkiria.pro/en/privacy/",
+  "license": "MIT",
+  "keywords": [
+    "ads",
+    "mcp",
+    "marketing",
+    "google-ads"
+  ]
+}

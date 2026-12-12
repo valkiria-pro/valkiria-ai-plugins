@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "valkiria-pinterest-ads": {
+      "type": "http",
+      "url": "https://valkiria.pro/mcp/pinterest-ads"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "valkiria-social-media",
+  "version": "1.0.0",
+  "description": "Organic social posts: results, content plans and drafts; publishing waits for owner approval.",
+  "author": {
+    "name": "Valkiria",
+    "url": "https://valkiria.pro"
+  },
+  "homepage": "https://valkiria.pro/en/ai/plugins/",
+  "privacyPolicyUrl": "https://valkiria.pro/en/privacy/",
+  "license": "MIT",
+  "keywords": [
+    "ads",
+    "mcp",
+    "marketing",
+    "social-media"
+  ]
+}
