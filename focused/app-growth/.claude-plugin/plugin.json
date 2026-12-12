@@ -1,0 +1,18 @@
+{
+  "name": "valkiria-app-growth",
+  "version": "1.0.0",
+  "description": "Apple Ads and app-store keywords: results, positions, waste; changes wait for owner approval.",
+  "author": {
+    "name": "Valkiria",
+    "url": "https://valkiria.pro"
+  },
+  "homepage": "https://valkiria.pro/en/ai/plugins/",
+  "privacyPolicyUrl": "https://valkiria.pro/en/privacy/",
+  "license": "MIT",
+  "keywords": [
+    "ads",
+    "mcp",
+    "marketing",
+    "app-growth"
+  ]
+}

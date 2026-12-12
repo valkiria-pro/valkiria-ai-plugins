@@ -1,9 +1,12 @@
 {
   "name": "valkiria",
-  "owner": { "name": "Valkiria", "url": "https://valkiria.pro" },
+  "owner": {
+    "name": "Valkiria",
+    "url": "https://valkiria.pro"
+  },
   "metadata": {
     "description": "Valkiria - paid growth, SMM, SEO and market analytics tools for AI assistants",
-    "version": "1.0.0"
+    "version": "1.1.0"
   },
   "plugins": [
     {
@@ -11,7 +14,165 @@
       "source": "./claude-code-plugin",
       "description": "Audit ad spend, draft paused campaigns and review recommendations via the Valkiria MCP server",
       "category": "marketing",
-      "tags": ["ads", "mcp", "marketing"]
+      "tags": [
+        "ads",
+        "mcp",
+        "marketing"
+      ]
+    },
+    {
+      "name": "valkiria-amazon-ads",
+      "source": "./focused/amazon-ads",
+      "description": "Amazon Ads: Sponsored Products, Brands, Display results and waste; changes need owner approval.",
+      "category": "marketing",
+      "tags": [
+        "ads",
+        "mcp",
+        "amazon-ads"
+      ]
+    },
+    {
+      "name": "valkiria-analytics",
+      "source": "./focused/analytics",
+      "description": "Read-only ad reporting across Google, Meta, TikTok, LinkedIn and more: spend, results, waste.",
+      "category": "marketing",
+      "tags": [
+        "ads",
+        "mcp",
+        "analytics"
+      ]
+    },
+    {
+      "name": "valkiria-app-growth",
+      "source": "./focused/app-growth",
+      "description": "Apple Ads and app-store keywords: results, positions, waste; changes wait for owner approval.",
+      "category": "marketing",
+      "tags": [
+        "ads",
+        "mcp",
+        "app-growth"
+      ]
+    },
+    {
+      "name": "valkiria-google-ads",
+      "source": "./focused/google-ads",
+      "description": "Google Ads: results, wasted spend, search terms, Quality Score; changes wait for owner approval.",
+      "category": "marketing",
+      "tags": [
+        "ads",
+        "mcp",
+        "google-ads"
+      ]
+    },
+    {
+      "name": "valkiria-linkedin-ads",
+      "source": "./focused/linkedin-ads",
+      "description": "LinkedIn Ads: campaign results, wasted spend, conversions; changes wait for owner approval.",
+      "category": "marketing",
+      "tags": [
+        "ads",
+        "mcp",
+        "linkedin-ads"
+      ]
+    },
+    {
+      "name": "valkiria-meta-ads",
+      "source": "./focused/meta-ads",
+      "description": "Facebook and Instagram ads: results, waste, creative fatigue; changes wait for owner approval.",
+      "category": "marketing",
+      "tags": [
+        "ads",
+        "mcp",
+        "meta-ads"
+      ]
+    },
+    {
+      "name": "valkiria-microsoft-ads",
+      "source": "./focused/microsoft-ads",
+      "description": "Microsoft Advertising (Bing): results, search terms, waste; changes wait for owner approval.",
+      "category": "marketing",
+      "tags": [
+        "ads",
+        "mcp",
+        "microsoft-ads"
+      ]
+    },
+    {
+      "name": "valkiria-pinterest-ads",
+      "source": "./focused/pinterest-ads",
+      "description": "Pinterest Ads: campaign results, wasted spend, creative fatigue; changes wait for owner approval.",
+      "category": "marketing",
+      "tags": [
+        "ads",
+        "mcp",
+        "pinterest-ads"
+      ]
+    },
+    {
+      "name": "valkiria-reddit-ads",
+      "source": "./focused/reddit-ads",
+      "description": "Reddit Ads: campaign results, wasted spend, creative fatigue; changes wait for owner approval.",
+      "category": "marketing",
+      "tags": [
+        "ads",
+        "mcp",
+        "reddit-ads"
+      ]
+    },
+    {
+      "name": "valkiria-seo",
+      "source": "./focused/seo",
+      "description": "Site audits, Google Search Console figures, tracked keyword positions and keyword ideas.",
+      "category": "marketing",
+      "tags": [
+        "ads",
+        "mcp",
+        "seo"
+      ]
+    },
+    {
+      "name": "valkiria-snapchat-ads",
+      "source": "./focused/snapchat-ads",
+      "description": "Snapchat Ads: campaign results, wasted spend, creative fatigue; changes wait for owner approval.",
+      "category": "marketing",
+      "tags": [
+        "ads",
+        "mcp",
+        "snapchat-ads"
+      ]
+    },
+    {
+      "name": "valkiria-social-media",
+      "source": "./focused/social-media",
+      "description": "Organic social posts: results, content plans and drafts; publishing waits for owner approval.",
+      "category": "marketing",
+      "tags": [
+        "ads",
+        "mcp",
+        "social-media"
+      ]
+    },
+    {
+      "name": "valkiria-telegram-ads",
+      "source": "./focused/telegram-ads",
+      "description": "Telegram Ads: views, clicks, spend and ad rule checks; changes wait for owner approval.",
+      "category": "marketing",
+      "tags": [
+        "ads",
+        "mcp",
+        "telegram-ads"
+      ]
+    },
+    {
+      "name": "valkiria-tiktok-ads",
+      "source": "./focused/tiktok-ads",
+      "description": "TikTok Ads: campaign results, wasted spend, creative fatigue; changes wait for owner approval.",
+      "category": "marketing",
+      "tags": [
+        "ads",
+        "mcp",
+        "tiktok-ads"
+      ]
     }
   ]
 }

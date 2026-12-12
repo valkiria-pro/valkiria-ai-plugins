@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "valkiria-microsoft-ads": {
+      "type": "http",
+      "url": "https://valkiria.pro/mcp/microsoft-ads"
+    }
+  }
+}

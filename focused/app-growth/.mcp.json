@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "valkiria-app-growth": {
+      "type": "http",
+      "url": "https://valkiria.pro/mcp/app-growth"
+    }
+  }
+}

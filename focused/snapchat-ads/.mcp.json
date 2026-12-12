@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "valkiria-snapchat-ads": {
+      "type": "http",
+      "url": "https://valkiria.pro/mcp/snapchat-ads"
+    }
+  }
+}

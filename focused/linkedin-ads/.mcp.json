@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "valkiria-linkedin-ads": {
+      "type": "http",
+      "url": "https://valkiria.pro/mcp/linkedin-ads"
+    }
+  }
+}

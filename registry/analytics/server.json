@@ -1,0 +1,28 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "pro.valkiria/analytics",
+  "title": "Valkiria Marketing Analytics",
+  "description": "Read-only ad reporting across Google, Meta, TikTok, LinkedIn and more: spend, results, waste.",
+  "websiteUrl": "https://valkiria.pro/en/ai/plugins/",
+  "repository": {
+    "url": "https://github.com/valkiria-pro/valkiria-ai-plugins",
+    "source": "github",
+    "id": "1462548586"
+  },
+  "icons": [
+    {
+      "src": "https://valkiria.pro/pwa-512x512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://valkiria.pro/mcp/analytics"
+    }
+  ]
+}

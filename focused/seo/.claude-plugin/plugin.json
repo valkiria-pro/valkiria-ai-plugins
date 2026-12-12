@@ -1,0 +1,18 @@
+{
+  "name": "valkiria-seo",
+  "version": "1.0.0",
+  "description": "Site audits, Google Search Console figures, tracked keyword positions and keyword ideas.",
+  "author": {
+    "name": "Valkiria",
+    "url": "https://valkiria.pro"
+  },
+  "homepage": "https://valkiria.pro/en/ai/plugins/",
+  "privacyPolicyUrl": "https://valkiria.pro/en/privacy/",
+  "license": "MIT",
+  "keywords": [
+    "ads",
+    "mcp",
+    "marketing",
+    "seo"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "valkiria-reddit-ads": {
+      "type": "http",
+      "url": "https://valkiria.pro/mcp/reddit-ads"
+    }
+  }
+}
